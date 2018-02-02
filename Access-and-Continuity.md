@@ -1,0 +1,1 @@
+This will show how the dialogue interacts with variables in your game and how to keep continuity over several different dialogues and even different play sessions. 
