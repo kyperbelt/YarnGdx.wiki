@@ -1,0 +1,1 @@
+this will explain how to load dialogues into yarngdx
