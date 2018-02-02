@@ -1,0 +1,1 @@
+This will include a more in depth guide on using custom commands and adding user created functions to the dialogue library.
