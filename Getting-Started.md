@@ -123,5 +123,7 @@ Here is a simple Example:
    }
 ```
 
+Note that this is only one of the several different ways you can go about doing this. Depending on what you are trying to achieve you can modify this to your liking. This library makes no assumptions about how you will use the results it provides you. For a more in depth look check this [Test Class](https://github.com/kyperbelt/YarnGdx/blob/master/core/src/tests/YarnLibgdx.java).
+
 
 
