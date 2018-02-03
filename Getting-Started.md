@@ -43,7 +43,7 @@ Once your dialogue is created you are ready to start using that bad boy to run y
 Example:
 ```java
     //loading from file
-    dialgue.loadFile("FilePath",false,false,null); //the parameters are loadFile(path,showtokens,show_parse,only_consider)
+    dialogue.loadFile("FilePath",false,false,null); //the parameters are loadFile(path,showtokens,show_parse,only_consider)
                                                    //Note: the only consider should be left null unless you are only trying 
                                                    //to load a single node from the file. 
     
@@ -56,3 +56,31 @@ Example:
     //loadString(text,filename,showtokens,showparse,onlyconsider)
 
 ```
+
+## Using Results
+
+Now that you have your programs loaded up into the dialogue you are going to want to do something with them. The way the dialogue currently works is you ask it for results and if it doesn't currently have any it will try to generate them by stepping through instructions in its Virtual Machine.
+
+Once a result is generated it is up to you as the programmer to check what kind of result it is and use it. 
+
+There are currently four types of results generated and they are as follows:
+- **LineResult** - text lines of dialogue
+- **OptionResult** - set of options for that requires a choice to be made
+- **CommandResult** - custom commands that must be parsed by the programmer
+- **NodeCompleteResult** - spat out when the current node is complete(Note: nodecomplete results don't necessarily mean end of execution)
+
+Before you can start polling results from the dialogue you must start the dialogue. If no node is passed in as the parameter then the **default** node `"Start"` will be used._(This assumes you have a node named start in your program)_.
+You should not continuously call the start method _(will cause a reset)_. 
+
+Example:
+```java
+    //check to make sure that the dialogue is not running and we should talk
+    //note: sometimes the dialogue will stop running if it is waiting for 
+    // you to make an option selection - 
+    if(dialogue.isRunning() == false && should_talk_to_dude == true){
+        dialogue.start("Dude"); //starts the dialogue at a node called Dude
+    }
+``` 
+
+
+
