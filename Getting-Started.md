@@ -43,9 +43,10 @@ Once your dialogue is created you are ready to start using that bad boy to run y
 Example:
 ```java
     //loading from file
-    dialogue.loadFile("FilePath",false,false,null); //the parameters are loadFile(path,showtokens,show_parse,only_consider)
-                                                   //Note: the only consider should be left null unless you are only trying 
-                                                   //to load a single node from the file. 
+    dialogue.loadFile("FilePath",false,false,null); 
+    //the parameters are loadFile(path,showtokens,show_parse,only_consider)
+    //Note: the only consider should be left null unless you are only trying 
+    //to load a single node from the file. 
     
     //loading from string
     dialogue.loadString("YourText","NameOfYourText",false,false,null);
