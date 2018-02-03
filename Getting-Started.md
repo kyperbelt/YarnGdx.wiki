@@ -81,7 +81,47 @@ Example:
     if(dialogue.isRunning() == false && should_talk_to_dude == true){
         dialogue.start("Dude"); //starts the dialogue at a node called Dude
     }
-``` 
+```
+
+Once that the dialogue is started it is entirely up to you to decide how you poll your Dialogue for results. In the background every time you poll a result the Virtual Machine will run instructions until it finds the appropriate result.
+
+Here is a simple Example:
+
+```java
+    //class variables
+    LineResult line;
+    OptionResult option;
+    //-------------------------
+    
+    //in your update method-----
+
+    //check if next result is a command
+    if(dialogue.isNextCommand()){
+        CommandResult command = dialogue.getNextAsCommand();
+        //arbitrary code to execute command
+        //here well just print it out to console
+        Gdx.app.log("Command:",command.getCommand());
+    }
+
+    //check that the current line is null and that the next result is a line
+    if(line == null && dialogue.isNextLine()){
+         line = dialogue.getNextAsLine(); //get the next result as a line
+    }
+
+   //check that there currently is no options and next result is options
+   if(options == null && dialogue.isNextOptions()){
+        option = dialogue.getNextAsOptions();
+   }
+
+   //check that there is no line and next result is node compelte
+   //usually this means there is nothing executing
+   if(line == null && dialogue.isNextComplete()){
+       dialogue.stop(); //stop the dialogue if it is already not stopped
+
+       //set some other arbitrary variable
+       talking = false;
+   }
+```
 
 
 
