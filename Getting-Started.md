@@ -1,1 +1,58 @@
-this will explain where to go after yarngdx is included in our project
+After you have included [YarnGdx](https://github.com/kyperbelt/YarnGdx) in your project The next step will be to make sure you have everything you need in order to begin creating interactive dialogues. I will be referring to the files created for use with this library as programs. 
+
+
+## Tools
+These are tools you are able to use to make creation of yarn dialogues much easier.
+- [Yarn Editor](https://github.com/InfiniteAmmoInc/Yarn#builds)
+
+## Prerequisites
+A list of things that you will need in order to create working Yarn Dialogues.
+- Knowledge of the [Yarn Language](https://github.com/kyperbelt/YarnGdx/wiki/Yarn-Language)
+
+## Creating A Dialogue
+in order to run your yarn dialogues you must first create a Dialogue object. The main things to keep in mind are:
+
+- Dialogue Contains Your Yarn Nodes.
+- Nodes Contain your lines/commands/text.
+- Result Objects are produced by the dialogues internal virtual machine.
+- You use Results in order to interface with your game in any way you desire.
+
+
+To create a dialogue you must pass on a [Continuity](https://github.com/kyperbelt/YarnGdx/wiki/Access-and-Continuity) to through the Dialogue constructor. The library provides you a default implementation called UserData but you can extends this or make your own.
+
+Example:
+
+```java
+    
+    //this creates a new data storage/continuity
+    UserData data = new UserData("test_data");
+
+    //create a new dialogue with the continuity provided
+    Dialogue dialogue = new Dialogue(data); 
+
+``` 
+
+## Loading Dialogues
+
+Once your dialogue is created you are ready to start using that bad boy to run your Yarn programs - but first lets load some programs into it. Some things to note:
+
+- You can load more than one program into a dialogue. 
+- You can load programs from a String or a file.
+- There are several formats supported including Json,yarn and [Twine - .twee](http://twinery.org/) format.
+
+Example:
+```java
+    //loading from file
+    dialgue.loadFile("FilePath",false,false,null); //the parameters are loadFile(path,showtokens,show_parse,only_consider)
+                                                   //Note: the only consider should be left null unless you are only trying 
+                                                   //to load a single node from the file. 
+    
+    //loading from string
+    dialogue.loadString("YourText","NameOfYourText",false,false,null);
+
+    //the params are similar only you put the contents of your nodes inside the text parameter
+    //and the name of the file is arbritrary name to use for logging purposes 
+    //the rest of the params are the same as loadFile
+    //loadString(text,filename,showtokens,showparse,onlyconsider)
+
+```
