@@ -71,7 +71,7 @@ Cashier: What would you like?
 -> Nothing.
 Cashier: Thank you for shopping with us!
 ```
-Notice that in the last shortcut option, we didn't have any text attached to it. If the user selected the last option ("Nothing."), then the next line to appear would be "Cashier:Thank you for shopping with us!".
+Notice that in the last shortcut option, we didn't have any text attached to it. If the user selected the last option `"Nothing."`, then the next line to appear would be `"Cashier:Thank you for shopping with us!"`.
 
 Shortcut options can be nested an unlimited amount of times, but like nesting in any language - too much can cause readability problems.
 
