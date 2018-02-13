@@ -5,13 +5,13 @@ this will be a run down of the yarn language syntax. for a more complete example
 They are as follows:
 
 - [Lines](#lines)
-- Options 
-- Shortcut Options
-- Commands 
-- Variables and If Statements
-- Expressions and Types
-- Functions
-- Operator Synonyms
+- [Options](#options) 
+- [Shortcut Options](#shortcut-options)
+- [Commands](#commands) 
+- [Variables and If Statements](#variables-and-if-statements)
+- [Expressions and Types](#expressions-and-types)
+- [Functions](#functions)
+- [Operator Synonyms](#operator-synonyms)
 
 ## Lines
 
