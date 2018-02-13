@@ -99,6 +99,7 @@ You can check the value of a variable using the `if` command:
 
 ## Expressions and Types
 
+
 ## Functions
 
 ## Operator Synonyms
