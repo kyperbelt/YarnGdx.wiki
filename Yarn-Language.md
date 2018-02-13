@@ -76,6 +76,14 @@ Notice that in the last shortcut option, we didn't have any text attached to it.
 Shortcut options can be nested an unlimited amount of times, but like nesting in any language - too much can cause readability problems.
 
 ## Commands
+Showing lines and giving the user options is great, but sometimes you might want to do something extra - like "change player sprite to sadface" or "move player to 22,25". You can use commands for this like so:
+
+```
+<<change player sprite to sadface>>
+``` 
+Any text inside the double-chevrons will be sent directly to your game as a String. It is up to you to decide how you will use this string. 
+
+YarnGdx has a special command called `stop`. If you include `<<stop>>` in your node, The entire conversation will stop. 
 
 ## Variables and If Statements
 
