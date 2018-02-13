@@ -48,6 +48,33 @@ If there are no options when the end of a node is reached, then the dialogue wil
 
 ## Shortcut Options
 
+Options are great, but if your node is not that big it could be cleaner and easier to read the flow of conversation if we can keep the options and answers in the same node. For this we can use Shortcut Options:
+
+```
+Jon: Hey, are you feeling ok?
+-> yeah, why do you ask?
+    Jon: Oh, you just look a bit down.
+-> no
+    Jon: Ok.
+Jon: I'll talk to you later.
+```
+When this is ran, YarnGdx will behave just as if this was all broken up into multiple nodes. 
+
+You can also give these shortcut options conditions, which can add another layer of interactivity by making options only appear is certain conditions are met:
+
+```
+Cashier: What would you like?
+-> Some gum please <<if $money >= 3>>
+    Cashier: Excellent choice!
+-> A Jack Daniels !<<if $money >= 12 and $age > 21>>
+    Cashier: Hmmm. Having a bit of a party are we?
+-> Nothing.
+Cashier: Thank you for shopping with us!
+```
+Notice that in the last shortcut option, we didn't have any text attached to it. If the user selected the last option ("Nothing."), then the next line to appear would be "Cashier:Thank you for shopping with us!".
+
+Shortcut options can be nested an unlimited amount of times, but like nesting in any language - too much can cause readability problems.
+
 ## Commands
 
 ## Variables and If Statements
