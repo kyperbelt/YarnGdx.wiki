@@ -83,9 +83,19 @@ Showing lines and giving the user options is great, but sometimes you might want
 ``` 
 Any text inside the double-chevrons will be sent directly to your game as a String. It is up to you to decide how you will use this string. 
 
-YarnGdx has a special command called `stop`. If you include `<<stop>>` in your node, The entire conversation will stop. 
+Yarn has a special command called `stop`. If you include `<<stop>>` in your node, The entire conversation will stop. 
 
 ## Variables and If Statements
+You can store values in variables. To do this, use the `set` command:
+```
+<<set $dead to true>>
+```
+You can check the value of a variable using the `if` command:
+```
+<<if $dead is true>>
+    You are dead!(This will only appear if dead is equal to true).
+<<endif>>
+```
 
 ## Expressions and Types
 
