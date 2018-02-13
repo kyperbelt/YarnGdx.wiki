@@ -60,7 +60,7 @@ Jon: I'll talk to you later.
 ```
 When this is ran, YarnGdx will behave just as if this was all broken up into multiple nodes. 
 
-You can also give these shortcut options conditions, which can add another layer of interactivity by making options only appear is certain conditions are met:
+You can also give these shortcut options conditions, which can add another layer of interactivity by making options only appear if certain conditions are met:
 
 ```
 Cashier: What would you like?
