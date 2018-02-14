@@ -141,4 +141,32 @@ BUT WAIT! there is more. You can do more complicated stuff like this:
 ```
 ## Functions
 
+You can call functions in your `if` commands. For example, YarnGdx provides a function called `visited` that takes in one parameter(`The name of the node to check`); It returns true or false depending on whether or not the node you specified has been ran.
+```
+<<if visited("Ship")>>
+    We already came to the ship!
+<<endif>>
+```
+
+You can't define your own functions inside Yarn itself, but they can be added at run-time. See [Custom Commands and Library Functions](https://github.com/kyperbelt/YarnGdx/wiki/CustomCommands-&-Library-Functions) for more information. 
+
 ## Operator Synonyms
+
+### Assignment
+| word | symbol
+|:---:|:---:|
+| `to` | `=` |
+
+### Comparison
+| word | symbol
+|:---:|:---:|
+| `and` | `&` |
+| `le`  | `<` |
+| `gt`  | `>` |
+| `or`  | `\|\|` |
+| `leq` | `<=` |
+| `geq` | `>=` |
+| `eq`  | `==` |
+| `is`  | `==` |
+| `neq` | `!=` |
+| `not` | `!` |
