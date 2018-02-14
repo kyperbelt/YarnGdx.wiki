@@ -98,7 +98,23 @@ You can check the value of a variable using the `if` command:
 ```
 
 ## Expressions and Types
+There are four different types of values in Yarn. They are `String`, `Number`, `Boolean`, and `Null`.
+- Strings contain text.
+- Numbers are floating-point numbers.
+- Booleans are either true of false
+- Null means no value.
 
+Yarn will automatically convert between types for you. For example:
+
+```
+<< if "hello world" == "hello world">>
+    The two strings are identical!
+<<endif>>
+
+<<if 1+2+"sup" == "3sup">>
+    Strings get joined together with other values!
+<<endif>> 
+``` 
 
 ## Functions
 
