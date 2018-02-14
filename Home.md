@@ -9,7 +9,7 @@ Once you have included [YarnGdx][1] in your project you can use the following pa
 3. ### [Using Results][4] _(incomplete)_
 4. ### [Access and Continuity][5] _(incomplete)_
 5. ### [Custom Commands & Library Functions][6] _(incomplete)_
-6. ### [Yarn Language][7] _(incomplete)_
+6. ### [Yarn Language][7] 
 
 
 
