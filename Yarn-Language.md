@@ -116,6 +116,29 @@ Yarn will automatically convert between types for you. For example:
 <<endif>> 
 ``` 
 
+As you can see doing math in yarn is simple. Here is how it looks using variables:
+```
+<<set $score = 1>>
+<<set $score = $score + 1 >>
+```
+Normal Order of Operations are followed, but using brackets will increase your readability( ͡° ͜ʖ ͡°). Your future self will thank you!
+
+You can also do this inside an `if` command like so:
+```
+<<if $score > 10>>
+    Your score is more than 10!
+<<endif>>
+```
+BUT WAIT! there is more. You can do more complicated stuff like this:
+```
+<<if $gems_collected == $total_gems and $time_remaining > 0>>
+    You win!
+<<elseif $gems_collected < $total_gems and time_remaining > 0>>
+    You need more gems!
+<<elseif $time_remaining <= 0>>
+    You ran out of time!
+<<endif>> 
+```
 ## Functions
 
 ## Operator Synonyms
