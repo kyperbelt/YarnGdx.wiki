@@ -1,4 +1,4 @@
-After you have included [YarnGdx](https://github.com/kyperbelt/YarnGdx) in your project The next step will be to make sure you have everything you need in order to begin creating interactive dialogues. I will be referring to the files created for use with this library as programs. 
+After you have included [YarnGdx](https://github.com/kyperbelt/YarnGdx) in your project The next step will be to make sure you have everything you need in order to begin creating interactive dialogues. I will be referring to the files created for use with this library as programs,scripts or dialogues. 
 
 
 ## Tools
