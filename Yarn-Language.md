@@ -171,4 +171,6 @@ You can't define your own functions inside Yarn itself, but they can be added at
 | `not` | `!` |
 
 
+
+---
 a lot of information comes straight from the [YarnSpinner Documentation](https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Advanced-Dialogue-Usage.md)
