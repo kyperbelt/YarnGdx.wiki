@@ -18,14 +18,14 @@ in order to run your yarn dialogues you must first create a Dialogue object. The
 - You use Results in order to interface with your game in any way you desire.
 
 
-To create a dialogue you must pass on a [Continuity](https://github.com/kyperbelt/YarnGdx/wiki/Access-and-Continuity) to through the Dialogue constructor. The library provides you a default implementation called UserData but you can extends this or make your own.
+To create a dialogue you must pass on a [Continuity](https://github.com/kyperbelt/YarnGdx/wiki/Access-and-Continuity) to through the Dialogue constructor. The library provides you a default implementation called DialogueData but you can extends this or make your own.
 
 Example:
 
 ```java
     
     //this creates a new data storage/continuity
-    UserData data = new UserData("test_data");
+    DialogueData data = new DialogueData("test_data");
 
     //create a new dialogue with the continuity provided
     Dialogue dialogue = new Dialogue(data); 
